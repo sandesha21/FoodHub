@@ -33,20 +33,6 @@
 
 ---
 
-## 📋 Table of Contents
-
-- [🍕 Project Overview](#-project-overview)
-- [📊 Dataset Information](#-dataset-information)  
-- [🔍 Key Analysis Areas](#-key-analysis-areas)
-- [📈 Key Findings](#-key-findings)
-- [🎯 Strategic Recommendations](#-strategic-recommendations)
-- [🛠️ Technical Implementation](#️-technical-implementation)
-- [🚀 Getting Started](#-getting-started)
-- [📊 Key Visualizations](#-key-visualizations)
-- [📝 Documentation](#-documentation)
-
----
-
 ## 🍕 Project Overview
 
 This **comprehensive data science and machine learning project** analyzes food delivery data for **FoodHub**, a food aggregator company operating in New York. The analysis provides actionable insights into customer behavior, restaurant performance, and operational efficiency using advanced statistical methods and machine learning algorithms to help improve business operations and customer experience.
@@ -169,14 +155,16 @@ FoodHub connects customers with multiple restaurants through a single smartphone
 ## 📁 Project Structure
 
 ```
-├── foodhub_comprehensive_data_analysis_machine_learning_v1.ipynb
-├── foodhub_comprehensive_data_analysis_machine_learning_v2.ipynb
+├── Foodhub_MachineLearnig_Project_v1.ipynb
+├── Foodhub_MachineLearnig_Project_v2.ipynb
 ├── foodhub_order.csv
 ├── PROJECT_REQUIREMENTS.md
 ├── README.md
-└── analysis_outputs/
-    ├── visualizations/
-    └── insights/
+├── LICENSE
+├── .gitignore
+└── .ipynb_checkpoints/
+    ├── Project1_Foodhub_sbadwaik_Learner_Notebook_Full_Code_Submission_v1-checkpoint.ipynb
+    └── Project1_Foodhub_sbadwaik_Learner_Notebook_Full_Code_Submission_v2-checkpoint.ipynb
 ```
 
 ## 🚀 Getting Started
@@ -187,10 +175,20 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
 ```
 
 ### Running the Analysis
-1. Clone the repository
-2. Open the Jupyter notebook
-3. Run all cells to reproduce the analysis
-4. Review insights and recommendations
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/sandesha21/foodhub-data-analysis.git
+   cd foodhub-data-analysis
+   ```
+2. Install required dependencies: 
+   ```bash
+   pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
+   ```
+3. Open either notebook version:
+   - `Foodhub_MachineLearnig_Project_v1.ipynb` - Initial analysis
+   - `Foodhub_MachineLearnig_Project_v2.ipynb` - Enhanced version
+4. Run all cells to reproduce the analysis
+5. Review insights and recommendations
 
 ## 📊 Key Visualizations
 
@@ -222,12 +220,11 @@ The project includes comprehensive visualizations and machine learning insights:
 
 ## 📝 Documentation
 
-- **[PROJECT_REQUIREMENTS.md](PROJECT_REQUIREMENTS.md)**: Detailed project specifications and requirements
-- **Version 1 Notebook**: Initial comprehensive data analysis
-- **Version 2 Notebook**: Enhanced analysis with statistical testing and machine learning
-- **Statistical Analysis**: Hypothesis testing and correlation analysis
-- **Machine Learning Models**: Customer segmentation and predictive analytics
-- **Business Recommendations**: SMART goals with implementation roadmap
+- **[PROJECT_REQUIREMENTS.md](PROJECT_REQUIREMENTS.md)**: Detailed project specifications and business questions
+- **Version 1 Notebook**: `Foodhub_MachineLearnig_Project_v1.ipynb` - Initial comprehensive data analysis
+- **Version 2 Notebook**: `Foodhub_MachineLearnig_Project_v2.ipynb` - Enhanced analysis with additional insights
+- **Data Source**: `foodhub_order.csv` - Complete dataset with 1,898 orders
+- **Business Context**: Statistical analysis and data-driven recommendations for FoodHub operations
 
 ## 🤝 Contributing
 
@@ -241,7 +238,7 @@ This project demonstrates professional data science practices including:
 
 ## 👨‍💻 Author  
 **Sandesh S. Badwaik**  
-*Data Scientist & Machine Learning Engineer*
+*Applied Data Scientist & Machine Learning Engineer*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sbadwaik/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandesha21)
